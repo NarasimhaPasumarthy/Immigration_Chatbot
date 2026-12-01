@@ -1,0 +1,5 @@
+--- before
++++ after
+@@ -90,2 +90 @@
+ .
+-FAKE LINE
